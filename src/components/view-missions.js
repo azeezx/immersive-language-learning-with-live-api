@@ -179,7 +179,7 @@ class ViewMissions extends HTMLElement {
         </div>
 
         <div style="margin-bottom: var(--spacing-md); text-align: center;">
-            <h2 style="font-size: 2.5rem; letter-spacing: -0.03em; margin-bottom: var(--spacing-xs);">Choose Your Quest</h2>
+            <h2 style="font-size: 2.5rem; letter-spacing: -0.03em; margin-bottom: var(--spacing-xs);">Choose Your XXXX Quest</h2>
             <p style="opacity: 0.7; font-size: 1.1rem;">Select a scenario to begin your immersive practice</p>
         </div>
 
